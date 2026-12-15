@@ -36,29 +36,29 @@ copy .env.example .env
 
 ---
 
-## 2. Configure Telegram & `.env`
+## 2. Configure `.env`
 
-1. In Telegram, message **`@BotFather`** with `/newbot` to get your **Bot Token**.
-2. In Telegram, message **`@userinfobot`** with `/start` to get your numeric **User ID**.
-3. Open `.env` from the terminal:
+Open `.env` from the terminal:
 
 ```bat
 notepad .env
 ```
 
-4. Set the two required variables and save:
+Set your Telegram Bot Token (provided by your administrator or your own Telegram bot) and the authorized numeric Telegram User ID(s), then save:
 
 ```env
-TELEGRAM_BOT_TOKEN=your_bot_token_here
-WHITELISTED_ADMINS=your_numeric_user_id_here
+TELEGRAM_BOT_TOKEN=your_telegram_bot_token_here
+WHITELISTED_ADMINS=123456789
 ```
+
+> Never commit `.env` or real tokens to Git. `.gitignore` already excludes `.env`.
 
 ### Environment Variables
 
 | Variable | Required | Default | Description |
 | --- | --- | --- | --- |
-| `TELEGRAM_BOT_TOKEN` | Yes | — | Bot token from `@BotFather` |
-| `WHITELISTED_ADMINS` | Yes | — | Comma-separated numeric Telegram User IDs |
+| `TELEGRAM_BOT_TOKEN` | Yes | — | Telegram Bot API token |
+| `WHITELISTED_ADMINS` | Yes | — | Comma-separated numeric Telegram User IDs allowed to access the bot |
 | `AUDIT_LOG_PATH` | No | `logs/security_audit.log` | Unauthorized access log file |
 | `VAULT_DIR` | No | `data/vault` | Validated records output folder |
 | `QUARANTINE_DIR` | No | `data/quarantine` | Invalid records output folder |
