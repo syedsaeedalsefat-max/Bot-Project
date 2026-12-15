@@ -1,0 +1,16 @@
+[project]
+name = "healthcare-ops-bot"
+version = "1.0.0"
+description = "RBAC-protected, non-blocking Telegram Bot controller for system health monitoring, background data pipeline execution, and verified CSV report delivery."
+requires-python = ">=3.11"
+dependencies = [
+    "python-telegram-bot>=21.6,<23.0",
+    "python-dotenv>=1.0.1",
+    "psutil>=6.0.0",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+pythonpath = ["."]
+testpaths = ["tests"]
